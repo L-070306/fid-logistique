@@ -8,8 +8,8 @@
   <h1> Plateforme logistique  </h1>
   <form method="post">{% csrf_token %}
     {% if form.errors %}<div class="msg error">Identifiant ou mot de passe incorrect.</div>{% endif %}
-    <div class="champ"><label for="id_username">Identifiant</label>{{ form.username }}</div>
-    <div class="champ"><label for="id_password">Mot de passe</label>{{ form.password }}</div>
+    <div class="champ"><label for="id_username">Identifiant de moi</label>{{ form.username }}</div>
+    <div class="champ"><label for="id_password">Mot de passe de moi</label>{{ form.password }}</div>
     <button class="primaire">Se connecter</button>
   </form>
 </div>
